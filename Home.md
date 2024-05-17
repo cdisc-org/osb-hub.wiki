@@ -2,7 +2,9 @@ Welcome to the collaboration team for utilizing the OpenStudyBuilder as Metadata
 
 # Purpose
 
-This Team is working on supporting the utilization of the OpenStudyBuilder open-source solution for the use case as metadata repository.
+This collaboration team is working on supporting the utilization of the [OpenStudyBuilder](https://openstudybuilder.com) open-source solution for the use case as metadata repository. This team is running as a [CDISC Open Source Alliance](https://cosa.cdisc.org/) (COSA) team.
+
+![OSB-MDR Team Logo](https://github.com/cdisc-org/osb-mdr/blob/main/images/OSB-MDR-Logo_380.png)
 
 # Team-Leads
 
