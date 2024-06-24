@@ -1,15 +1,25 @@
-Welcome to the collaboration team for utilizing the OpenStudyBuilder as Metadata Repository wiki!
+Welcome to the OSB-Hub collaboration team!
+
+![Project Logo](./images/OSB-Hub-Logo_300.png)
 
 # Purpose
 
-This collaboration team is working on supporting the utilization of the [OpenStudyBuilder](https://openstudybuilder.com) open-source solution for the use case as metadata repository. This team is running as a [CDISC Open Source Alliance](https://cosa.cdisc.org/) (COSA) team.
+The OpenStudyBuilder Hub (OSB-Hub) is a collaboration team under the umbrella of the CDISC Open Source Alliance (COSA). Our mission is to support the utilization and enhancement of the OpenStudyBuilder open-source tool. Here, we not only collect valuable feedback and use-cases but also actively run focused projects. Join us to drive innovation forward through both community engagement and project execution.
 
-![OSB-MDR Team Logo](https://github.com/cdisc-org/osb-mdr/blob/main/images/OSB-MDR-Logo_380.png)
+😊 Join us on Slack: [Invite](https://join.slack.com/t/osb-mdr/shared_invite/zt-2iwjqjg76-r0NW6pRH5GnGQQ~~izLc_A)
+
+💡Feedback on Use-Cases: [Discussions](https://github.com/cdisc-org/osb-hub/discussions/categories/use-cases)
+
+📚 Checkout progress: [Wiki](https://github.com/cdisc-org/osb-hub/wiki)
 
 # Team-Leads
 
 This team is lead by Katja Glaß, Panikos Christofi and Pascal Bouquet. Please feel free to reach out to us via slack.
 
-# Communication
+# Use-Case definition & prioritize
 
-There is a dedicated Slack channel available for communication and discussion. Please join our workspace [here](https://join.slack.com/t/osb-mdr/shared_invite/zt-2iwjqjg76-r0NW6pRH5GnGQQ~~izLc_A).
+We've curated a list of [use-cases](https://github.com/cdisc-org/osb-hub/discussions/categories/use-cases) awaiting your input to priories and expand this list. Your votes help prioritize our work at OSB-Hub these use-cases, guiding our efforts towards addressing the most critical needs. The results will feed into the OpenStudyBuilder project. Feel empowered to contribute additional use-cases and enrich existing ones with specific requirements. Engage in discussions, shaping the future of OpenStudyBuilder according to community insights. Together, we'll chart the course for our upcoming trails.
+
+## OpenStudyBuilder Hub Trails (OSB-Hub-Trails)
+
+We organize focused projects, known as OpenStudyBuilder Hub Trails, where we collaborate to develop documentation and best practices for applying specific use cases in real-life scenarios. These efforts may include creating supporting tools, such as those for import processes, and specifying additional requirements and concepts for potential integration into OpenStudyBuilder.
