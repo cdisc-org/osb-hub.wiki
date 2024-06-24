@@ -1,4 +1,5 @@
 - [Home](./home)
+- [Use Cases](./UseCases.md)
 - Trails
   - [OBS Trail Controlled Terminology](./Trail-ControlledTerminology)
 - Meetings

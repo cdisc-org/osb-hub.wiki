@@ -1,0 +1,42 @@
+# Use Cases
+
+We currently have a list of the following use-cases which can be discussed, enlarged and voted in the [Discussion](https://github.com/cdisc-org/osb-hub/discussions/categories/use-cases) area.
+
+- UC1: Defining Enterprise Meta - Controlled Terminology, Dictionaries and Unit Of Measure
+  - UC1.1: Controlled Terminology
+  - UC1.2: Dictionaries
+  - UC1.3: Unit Mappings
+- UC2:  Defining Enterprise Meta - Clinical Standards
+  - UC2.1: Biomedical Concepts (e.g. Activities)
+  - UC2.2: Protocol Standards / Templates
+  - UC2.3: CRF / CDASH Standards
+  - UC2.4: SDTM+ Standards (+ Implementation Guides)
+  - UC2.5: ADAM Standards (+ Implementation Guides)
+- UC3: Defining clinical study meta data	
+  - UC3.1: Create protocol metadata and study metadata
+  - UC3.2: Support protocol digitalization (e.g. PDF to metadata)
+  - UC3.3: Import USDM / M11
+- UC4: Integration with data collection systems
+  - UC4.1: Managing CRF standards
+  - UC4.2: Support EDC Automations
+  - UC4.3: Support eCOA
+  - UC4.4: Support laboratory 
+  - UC4.5: Support Others (e.g. diaries)
+- UC5: Enabling transformation through Code Generation
+  - UC5.1: Support generating raw data to SDTM transformation rules
+  - UC5.2 Support generation SDTM to ADAM transformation rules
+  - UC5.3 Support code generation for TLF
+- UC6: Enabling Document generation
+  - UC6.1: Protocol
+  - UC6.2: USDM / M11
+  - UC6.3: Clinical Data Review Plan
+  - UC6.4: Statistical Analysis Plan
+  - UC6.5: Define.xml 
+  - UC6.6: ADRG, SDRG
+  - UC6.7: CSR
+  - UC6.8: Narratives
+  - UC6.9: Metadata export for various purposes (e.g. protocol optimization, study costs, patient burden estimation, critical data tagging)
+- UC7: Impact Analysis and Orchestrating
+  - UC7.1: Protocol Change
+  - UC7.2: Clinical standard version updates
+  - UC7.3: Version updates

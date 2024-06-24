@@ -1,6 +1,6 @@
 Welcome to the OSB-Hub collaboration team!
 
-![Project Logo](./images/OSB-Hub-Logo_300.png)
+![Project Logo](./images/OSB-Hub-Logo_150.png)
 
 # Purpose
 
