@@ -12,7 +12,7 @@ The OpenStudyBuilder Hub (OSB-Hub) is a collaboration team under the umbrella of
 
 📚 Checkout information: [Wiki](https://github.com/cdisc-org/osb-hub/wiki)
 
-**Kick-off** - Monday 17. July 2024 15:00 - 15:50 CEST ([.ics](./other/2024-07-15-OSB-Hub-OSB-Trail-ControlledTerminology.ics)).
+**Kick-off** - Monday 17. July 2024 15:00 - 15:50 CEST ([dial in link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_Njg1ZmQ3YjktNTMyOC00ZDA3LWJjZjAtZGUzNzQ1ZDA0OGQx%40thread.v2/0?context=%7b%22Tid%22%3a%22fdfed7bd-9f6a-44a1-b694-6e39c468c150%22%2c%22Oid%22%3a%2218ab59ad-5e0f-42b8-9792-1e2d685d0c81%22%7d) / [.ics](./other/2024-07-15-OSB-Hub-OSB-Trail-ControlledTerminology.ics)).
 
 # Team-Leads
 
