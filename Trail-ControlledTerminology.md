@@ -8,6 +8,8 @@ Timeline | July 2024 – December 2024
 Outcome	| Documentation & best practices<br/>Supporting script(s) / tool(s)<br/>Additional requirements
 Collaboration | Support documentation<br/>Join discussion and requirement collection<br/>Review documentation<br/>Create specifications & requirements<br/>Implement supporting tool, e.g. Excel interface / importer/exporter
 
+**Next Meeting:** [OSB-Trail-ControlledTerminology - Action Planning Meeting](https://register.gotowebinar.com/register/6422464462240619104) - 9. September
+
 ## Timeline
 
 We use the first two month to welcome new team members and define, discuss and describe all related processes and requirements. Please join our discussions in [Slack](https://join.slack.com/t/osb-mdr/shared_invite/zt-2iwjqjg76-r0NW6pRH5GnGQQ~~izLc_A) and in the [Discussion](https://github.com/cdisc-org/osb-hub/discussions/categories/use-cases) area.
